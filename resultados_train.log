@@ -1,0 +1,36 @@
+﻿pygame 2.6.1 (SDL 2.28.4, Python 3.10.11)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+Ep   20 | puntaje   1 | media(50)  0.10 | récord   1 | eps 0.818 |    34s
+Ep   40 | puntaje   2 | media(50)  0.28 | récord   2 | eps 0.669 |    72s
+Ventana cerrada: el entrenamiento sigue sin visualización.
+Ep   60 | puntaje   2 | media(50)  0.40 | récord   2 | eps 0.547 |    83s
+Ep   80 | puntaje   2 | media(50)  1.02 | récord   4 | eps 0.448 |    92s
+Ep  100 | puntaje   0 | media(50)  1.58 | récord   4 | eps 0.366 |   100s
+Ep  120 | puntaje   4 | media(50)  2.22 | récord   5 | eps 0.299 |   107s
+Ep  140 | puntaje   5 | media(50)  2.98 | récord  13 | eps 0.245 |   117s
+Ep  160 | puntaje   5 | media(50)  4.36 | récord  13 | eps 0.200 |   129s
+Ep  180 | puntaje  14 | media(50)  5.28 | récord  16 | eps 0.164 |   141s
+Ep  200 | puntaje   4 | media(50)  5.88 | récord  23 | eps 0.134 |   154s
+Ep  220 | puntaje  12 | media(50)  5.82 | récord  23 | eps 0.110 |   165s
+Ep  240 | puntaje  13 | media(50)  7.60 | récord  28 | eps 0.090 |   184s
+Ep  260 | puntaje  16 | media(50)  9.12 | récord  29 | eps 0.073 |   204s
+Ep  280 | puntaje  30 | media(50) 11.24 | récord  30 | eps 0.060 |   227s
+Ep  300 | puntaje  22 | media(50) 13.72 | récord  33 | eps 0.049 |   255s
+Ep  320 | puntaje   6 | media(50) 14.38 | récord  33 | eps 0.040 |   282s
+Ep  340 | puntaje  19 | media(50) 16.06 | récord  38 | eps 0.033 |   313s
+Ep  360 | puntaje  27 | media(50) 16.44 | récord  38 | eps 0.027 |   346s
+Ep  380 | puntaje  12 | media(50) 18.86 | récord  47 | eps 0.022 |   382s
+Ep  400 | puntaje  39 | media(50) 20.72 | récord  47 | eps 0.018 |   428s
+Ep  420 | puntaje  20 | media(50) 20.96 | récord  47 | eps 0.015 |   485s
+Ep  440 | puntaje  25 | media(50) 20.86 | récord  49 | eps 0.012 |   543s
+Ep  460 | puntaje  19 | media(50) 22.08 | récord  49 | eps 0.010 |   610s
+Ep  480 | puntaje  11 | media(50) 23.68 | récord  49 | eps 0.010 |   667s
+Ep  500 | puntaje  25 | media(50) 22.78 | récord  49 | eps 0.010 |   710s
+Ep  520 | puntaje  15 | media(50) 22.26 | récord  49 | eps 0.010 |   761s
+Ep  540 | puntaje  44 | media(50) 22.50 | récord  49 | eps 0.010 |   809s
+Ep  560 | puntaje  37 | media(50) 21.96 | récord  49 | eps 0.010 |   855s
+Ep  580 | puntaje  30 | media(50) 20.78 | récord  49 | eps 0.010 |   895s
+Ep  600 | puntaje  14 | media(50) 21.88 | récord  49 | eps 0.010 |   950s
+
+Listo. Récord: 49 | Media últimos 50: 21.88
+Modelo: modelos/dqn_snake.pth | Gráfica: resultados/entrenamiento.png
